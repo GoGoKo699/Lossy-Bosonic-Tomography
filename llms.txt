@@ -1,0 +1,10 @@
+# Lossy Bosonic Tomography
+
+Recover the input of a known vacuum attenuator under a mean photon budget. The asymptotic equivalent is for the natural logarithm of copy count at fixed confidence. No input cutoff, Gaussianity or efficient processing is assumed.
+
+- Start with README.md for the half-transmission comparison.
+- Use science/README.md for the exact claim and Fourier normalization.
+- Use science/reconstruction.md for the physical fit and shared disk samples.
+- Use science/converse.md for compact support, the mask, unbounded inverses and product testing. Keep joint measurements separate from direct heterodyne.
+- Learn via learning/bridge.md then learning/milestones.md. Consult references/README.md for earlier experiments.
+- Reproduce via verification/README.md and python3 verification/check.py. The finite examples test identities. The rates follow from the proofs.
