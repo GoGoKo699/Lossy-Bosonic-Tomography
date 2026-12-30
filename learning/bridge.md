@@ -20,3 +20,9 @@ Consider two orthogonal packets with amplitude 0.1 on the remote one. Its popula
 2. [Testing](../science/converse.md) replaces Gaussian packets by compact approximations, then adds a faint common background. The first step makes a genuine empty strip. The second turns a bound on amplitudes into a bound on discrimination with many copies.
 
 The detector calculation predicts the constants. These two arguments make them minimax constants.
+
+## When transmission changes on every shot
+
+Choose transmissions one and one half with equal probabilities. At large Fourier radius compare inverting each shot with giving more weight to better transmissions. Which estimator has the smaller second moment?
+
+[Work through the argument](../science/observed-fading.md) · [Check a finite case](../verification/check_observed_fading.py)

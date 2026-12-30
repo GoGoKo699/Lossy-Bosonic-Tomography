@@ -8,3 +8,9 @@ Recover the input of a known vacuum attenuator under a mean photon budget. The a
 - Use science/converse.md for compact support, the mask, unbounded inverses and product testing. Keep joint measurements separate from direct heterodyne.
 - Learn via learning/bridge.md then learning/milestones.md. Consult references/README.md for earlier experiments.
 - Reproduce via verification/README.md and python3 verification/check.py. The finite examples test identities. The rates follow from the proofs.
+
+## When transmission changes on every shot
+
+[Result, assumptions and limitations](science/observed-fading.md) · [Worked question](learning/bridge.md) · [Finite check](verification/check_observed_fading.py)
+
+Choose transmissions one and one half with equal probabilities. At large Fourier radius compare inverting each shot with giving more weight to better transmissions. Which estimator has the smaller second moment?
