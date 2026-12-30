@@ -31,6 +31,10 @@ A component of amplitude about $`\epsilon`$ can sit about $`E/\epsilon^2`$ photo
 
 These asymptotic equivalents concern natural logarithms. They give neither finite-error ratios of copy counts nor an efficient computation guarantee. Ideal phase calibration and real-valued measurements are assumed. General optical preprocessing before heterodyne changes that receiver class.
 
+## When transmission changes on every shot
+
+If the receiver learns each transmission, a Laplace transform of the loss law controls reconstruction. One example changes the leading logarithm of the homodyne copy cost from order $`1/\epsilon^2`$ to order $`1/\epsilon`$. [Proof and example](science/observed-fading.md)
+
 ## Reproduce the checks
 
 Run `python3 verification/check.py` from the repository root with Python 3.10 or later. The [verification guide](verification/README.md) explains the kernel, packet, background and product checks and their limits.
